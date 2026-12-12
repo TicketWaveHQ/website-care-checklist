@@ -275,9 +275,9 @@ The goal is that by report time, the boring checks are already done and green, a
 
 ## Who maintains this
 
-This checklist is written and maintained by [Jordan Gilbert](https://veryseoly.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) for [TicketWave HQ](https://ticketwavehq.com), as part of its [digital practice](https://ticketwavehq.com/practices/digital).
+This checklist is written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) for [TicketWave HQ](https://ticketwavehq.com), as part of its [digital practice](https://ticketwavehq.com/practices/digital).
 
-For sites that answer to a regulator or a formal assurance standard, that same hygiene has to be built to a documented baseline and evidenced, not just performed. That is what our sibling brand [Custodiance](https://custodiance.com) is for: managed web and email infrastructure for UK regulated practices, built to their regulator's standard, and offered as a pilot. [VerySEOly](https://veryseoly.com) offers straightforward website care.
+For sites that answer to a regulator or a formal assurance standard, that same hygiene has to be built to a documented baseline and evidenced, not just performed. That is what our sibling brand [Custodiance](https://custodiance.com) is for: managed web and email infrastructure for UK regulated practices, built to their regulator's standard, and offered as a pilot. [Dacros](https://dacros.com) (formerly VerySEOly) offers straightforward website care.
 
 You do not need either of them to use this repo. It is here to be useful on its own.
 
