@@ -275,7 +275,7 @@ The goal is that by report time, the boring checks are already done and green, a
 
 ## Who maintains this
 
-This checklist is written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) for [TicketWave HQ](https://ticketwavehq.com), as part of its [digital practice](https://ticketwavehq.com/practices/digital).
+This checklist is written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) for [TicketWave HQ](https://dacros.com/about), as part of its [digital practice](https://dacros.com).
 
 For sites that answer to a regulator or a formal assurance standard, that same hygiene has to be built to a documented baseline and evidenced, not just performed. [Dacros](https://dacros.com) (formerly VerySEOly) offers website care, for regulated practices as for any other business; the practice stays responsible for its own compliance.
 
@@ -293,4 +293,4 @@ Improvements are welcome. If a check is missing, unclear, or plain wrong, open a
 
 This work is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-You may share and adapt it, including commercially, as long as you give appropriate credit. Fork it, rebrand it, and make it your own team's runbook. Attribution to [TicketWave HQ](https://ticketwavehq.com) is all we ask. See [NOTICE](NOTICE).
+You may share and adapt it, including commercially, as long as you give appropriate credit. Fork it, rebrand it, and make it your own team's runbook. Attribution to [TicketWave HQ](https://dacros.com/about) is all we ask. See [NOTICE](NOTICE).

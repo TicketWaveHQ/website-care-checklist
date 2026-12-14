@@ -10,7 +10,7 @@
 #
 # Requires: bash, curl, openssl, python3. Exit code is the number of failed
 # cases (0 means everything passed). Part of the Website Care Checklist by
-# TicketWave HQ (https://ticketwavehq.com), CC BY 4.0.
+# TicketWave HQ (https://dacros.com/about), CC BY 4.0.
 
 set -uo pipefail
 cd "$(dirname "$0")/.."

@@ -15,7 +15,7 @@ name: Monthly website care checks
 # With no SITE_URL the scheduled run only reports that nothing is configured,
 # and succeeds. Offline tests of the scripts themselves are in ci.yml.
 #
-# CC BY 4.0 - TicketWave HQ (https://ticketwavehq.com)
+# CC BY 4.0 - TicketWave HQ (https://dacros.com/about)
 
 on:
   schedule:
