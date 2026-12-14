@@ -165,4 +165,4 @@ option, the cost or effort, and the risk of doing nothing.>
 ---
 
 *Prepared using the Website Care Checklist by TicketWave HQ
-(https://ticketwavehq.com), CC BY 4.0.*
+(https://dacros.com/about), CC BY 4.0.*

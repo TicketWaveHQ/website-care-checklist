@@ -11,7 +11,7 @@
 
 version: "1.0"
 license: "CC-BY-4.0"
-maintainer: "TicketWave HQ (https://ticketwavehq.com)"
+maintainer: "TicketWave HQ (https://dacros.com/about)"
 
 sections:
   - id: uptime

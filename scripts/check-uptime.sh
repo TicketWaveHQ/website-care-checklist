@@ -15,7 +15,7 @@
 # 3 request failed (timeout, DNS, connection).
 #
 # Part of the Website Care Checklist by TicketWave HQ
-# (https://ticketwavehq.com), CC BY 4.0.
+# (https://dacros.com/about), CC BY 4.0.
 
 set -euo pipefail
 

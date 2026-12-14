@@ -15,7 +15,7 @@
 # 2 already expired, 3 could not read the certificate.
 #
 # Requires: openssl. Part of the Website Care Checklist by TicketWave HQ
-# (https://ticketwavehq.com), CC BY 4.0.
+# (https://dacros.com/about), CC BY 4.0.
 
 set -euo pipefail
 

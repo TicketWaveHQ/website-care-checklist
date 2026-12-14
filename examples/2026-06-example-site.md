@@ -186,4 +186,4 @@ replacement and bring the option to you rather than let it drift.
 ---
 
 *Prepared using the Website Care Checklist by TicketWave HQ
-(https://ticketwavehq.com), CC BY 4.0.*
+(https://dacros.com/about), CC BY 4.0.*
